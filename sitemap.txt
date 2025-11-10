@@ -1,0 +1,12 @@
+/benefits-of-decentralized-platforms.html
+/blog/blockchains-role-in-decentralized-lending.html
+/blog/decentralized-lending-new-era.html
+/blog
+/blog/peer-to-peer-lending-how-it-works.html
+/future-of-digital-lending.html
+/
+/peer-to-peer-lending-explained.html
+/privacy-policy-winfleet.html
+/sign-in.html
+/sign-up.html
+/understanding-blockchains-role.html
